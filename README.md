@@ -20,7 +20,7 @@ sudo make clean install
 
 cd
 
-cd lvnd-rice/st-9.3
+cd lvnd-rice/st-0.9.3
 
 sudo make clean install
 
