@@ -3,7 +3,7 @@
 /* See LICENSE file for copyright and license details. */
 
 /* appearance */
-static const unsigned int borderpx  = 0;        /* border pixel of windows */
+static const unsigned int borderpx  = 3;        /* border pixel of windows */
 static const unsigned int snap      = 0;       /* snap pixel */
 static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 0;        /* 0 means bottom bar */
@@ -11,12 +11,12 @@ static const char *fonts[]          = { "monospace:size=10" };
 static const char dmenufont[]       = "monospace:size=10";
 #define COORDINATES_STYLE "[x%d y%d]" /* The style of coordinates displayed in bar, do not remove %d. */
 
-static MAYBE_CONST char normbgcolor[]           = "#000000";
+static MAYBE_CONST char normbgcolor[]           = "#b48ead";
 static MAYBE_CONST char normbordercolor[]       = "#b48ead";
 static MAYBE_CONST char normfgcolor[]           = "#ffffff";
-static MAYBE_CONST char selfgcolor[]            = "#000000";
-static MAYBE_CONST char selbordercolor[]        = "#ffffff";
-static MAYBE_CONST char selbgcolor[]            = "#b48ead";
+static MAYBE_CONST char selfgcolor[]            = "#ffffff";
+static MAYBE_CONST char selbordercolor[]        = "#b48ead";
+static MAYBE_CONST char selbgcolor[]            = "#8e6887";
 static MAYBE_CONST char *colors[][3] = {
        /*               fg           bg           border   */
        [SchemeNorm] = { normfgcolor, normbgcolor, normbordercolor },
@@ -36,7 +36,7 @@ static const int user_bh = 0;
 
 #if BAR_PADDING
 static const int top_vertpad = 0;          /* top vertical padding of bar */ 
-static const int bottom_vertpad = 5;       /* bottom vertical padding of bar */
+static const int bottom_vertpad = 10;       /* bottom vertical padding of bar */
 static const int left_sidepad = 300;         /* left horizontal padding of bar */
 static const int right_sidepad = 300;        /* right horizontal padding of bar */
 #endif
@@ -75,7 +75,7 @@ static const char *occupiedtags[] = { "1+", "2+", "3+", "4+", "5+", "6+", "7+", 
 /* vxwm will execute this on startup (can be skipped with -ignoreautostart vxwm flag). */
 
 static const char *const autostart[] = {
-	"~/rice/vxwm/autostart.sh",
+	"~/lvnd-rice/vxwm/autostart.sh",
 	NULL /* must end with NULL */
 };
 #endif
@@ -123,7 +123,7 @@ static const Layout layouts[] = {
 
 /* commands */
 static char dmenumon[2] = "0"; /* component of dmenucmd, manipulated in spawn() */
-static const char *dmenucmd[] = { "dmenu_run", "-fn", dmenufont, "-nb", normbgcolor, "-nf", normfgcolor, "-sb", selbordercolor, "-sf", selfgcolor, NULL };
+static const char *dmenucmd[] = { "dmenu_run", NULL };
 
 static const char *termcmd[]  = { "st", NULL };
 

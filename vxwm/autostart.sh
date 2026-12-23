@@ -1,3 +1,3 @@
 #!/bin/bash
-xwallpaper --stretch $HOME/rice/white.jpeg &
+xwallpaper --stretch $HOME/lvnd-rice/white.jpeg &
 picom &

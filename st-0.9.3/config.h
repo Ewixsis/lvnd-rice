@@ -96,14 +96,14 @@ unsigned int tabspaces = 8;
 /* Terminal colors (16 first used in escape sequence) */
 static const char *colorname[] = {
 	/* 8 normal colors */
-	"#000000",
-	"#b48ead",
-	"#b48ead",
-	"#b48ead",
-	"#b48ead",
-	"#b48ead",
-	"#b48ead",
 	"#ffffff",
+	"#b48ead",
+	"#b48ead",
+	"#b48ead",
+	"#8e6887",
+	"#b48ead",
+	"#b48ead",
+	"#b48ead",
 
 	/* 8 bright colors */
 	"#b48ead",
@@ -113,15 +113,15 @@ static const char *colorname[] = {
 	"#b48ead",
 	"#b48ead",
 	"#b48ead",
-	"#ffffff",
+	"#8e6887",
 
 	[255] = 0,
 
 	/* more colors can be added after 255 to use with DefaultXX */
-	"#cccccc",
-	"#555555",
-	"gray90", /* default foreground colour */
-	"black", /* default background colour */
+	"#ffffff",
+	"#ffffff",
+	"#ffffff", /* default foreground colour */
+	"#ffffff", /* default background colour */
 };
 
 
