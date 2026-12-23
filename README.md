@@ -34,7 +34,7 @@ cd lvnd-rice/dmenu-5.4
 make clean install
 
 # done
-## Old Screenshots
+## Old Screenshot
 
 <div align="center">
   <img src="screenshot(old).png" width="100%" />
