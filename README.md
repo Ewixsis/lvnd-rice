@@ -2,8 +2,8 @@
 
 | | |
 |:---:|:---:|
-| ![](screenshot/screenshot.png) | ![](screenshot/screenshot2.png) |
-| ![](screenshot/screenshot3.png) | ![](screenshot/screenshot4.png) |
+| ![](screenshot/screenshot1) | ![](screenshot/screenshot2) |
+| ![](screenshot/screenshot3) | ![](screenshot/screenshot4) |
 
 
   
